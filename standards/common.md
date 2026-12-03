@@ -30,7 +30,7 @@
 | Time per wireless channel | 5 s | FR-07 |
 | Wait for an effect to appear | 3 s | FR-08 |
 | Wait before checking an `unsure` result again | About 3 s | FR-08 |
-| Fingerprint similarity to re-find a control | 0.7 | FR-09 |
+| Re-finding a control: largest move of its center from the saved place | 10% of the image | FR-09 |
 | Press tries | At most 2 | FR-11 |
 | Weight of the newest result in channel scores | 30% | FR-12 |
 | Link confidence step, Stale below | +0.05, 0.2 | FR-12 |

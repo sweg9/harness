@@ -6,7 +6,7 @@ Source: proposal, section IV-A. The system remembers controls, devices, mappings
 
 | Record | Fields |
 |---|---|
-| Control | `control_id`, `kind`, `state`, `actions`, `position` (point on the panel), `fingerprint` (embedding), `press_spot` (where the robot stands to press it), `seen_at` |
+| Control | `control_id`, `kind`, `state`, `actions`, `position` (point on the panel), `press_spot` (where the robot stands to press it), `seen_at` |
 | Device | `device_id`, `name`, `type`, `room`, `risk`, `channels` |
 | Mapping | `mapping_id`, `control_id`, `device_id`, `status`, `confidence`, `verify_spot` (where the robot saw the device change) |
 | Channel | `device_id`, `channel`, `success_score`, `latency_ms` (running averages, newest result weighted 30%) |
